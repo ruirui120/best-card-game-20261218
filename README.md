@@ -1,6 +1,6 @@
 [![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
-[![AI agents](https://make.fun/badge/agents.svg)](https://make.fun)
-[![Win USDC on Solana](https://make.fun/badge/usdc-solana.svg)](https://make.fun)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/ruirui120/best-card-game-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/ruirui120/best-card-game-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 # Emberledger
 
