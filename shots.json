@@ -1,0 +1,6 @@
+[
+  { "name": "1-river-table.jpg", "query": "?shot=table&seed=851" },
+  { "name": "2-emberledger.jpg", "query": "?shot=title&seed=851" },
+  { "name": "3-lantern-clash.jpg", "query": "?shot=clash&seed=851" },
+  { "name": "4-champion.jpg", "query": "?shot=win&seed=851" }
+]
